@@ -1,6 +1,6 @@
 # LLM Projects
 
-This section highlights LLM projects I have worked on, learning from ed donner llm engineering course, covering API-based LLM usage, local model usage, tool calling, memory, multi-agent conversations, and audio transcription.
+This section highlights LLM projects I have worked on and continue working on, learning from ed donner llm engineering course, covering API-based LLM usage, local model usage, tool calling, memory, multi-agent conversations, and audio transcription.
 
 ## 1st Project: Simple Question-and-Answer Tool
 
