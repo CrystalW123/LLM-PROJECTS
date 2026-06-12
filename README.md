@@ -51,3 +51,12 @@ The tool transcribes the audio and then formats the output based on the user’s
 - Clean up the transcription into readable text
 
 This project combines audio transcription with LLM-based formatting and summarization.
+
+
+## 3rd Project 2.0: Synthetic Data Generator
+
+![Synthetic Data Generator](resources/synthetic_data_generator.png)
+
+This is a learning project that uses an open-source language model from Hugging Face to generate synthetic data based on user-defined requirements. Users can specify details such as the country, sector, columns, and number of rows, and the model generates both the data rules and the final synthetic dataset.
+
+The project runs locally depending on available compute resources and uses model quantization to reduce memory usage during inference.
